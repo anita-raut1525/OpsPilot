@@ -36,3 +36,8 @@ logs/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Python testing
+.pytest_cache/
+.coverage
+htmlcov/
